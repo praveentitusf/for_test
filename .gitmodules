@@ -1,0 +1,6 @@
+[submodule "libs/flask"]
+	path = libs/flask
+	url = https://github.com/pallets/flask
+[submodule "libs/samplemod"]
+	path = libs/samplemod
+	url = https://github.com/navdeep-G/samplemod
